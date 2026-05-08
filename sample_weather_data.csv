@@ -1,6 +1,6 @@
 City,Temperature,Condition,Humidity,Wind Speed
-Mannheim,50.4,Clear,46,2.5
-Munich,45.1,Clear,70,2.2
-Salzburg,52.0,Clear,54,2.9
-Heidelberg,46.9,Clear,59,3.8
-Frankfurt,48.7,Clear,57,3.8
+Mannheim,63.0,Clear,52,5.6
+Munich,57.7,Clear,59,4.7
+Salzburg,62.8,Patchy rain nearby,55,2.2
+Heidelberg,53.2,Clear,75,6.3
+Frankfurt,58.5,Clear,51,4.9
